@@ -1,6 +1,6 @@
 # Júlio Neto
 
-Estudante de Sistemas de Informação no CEFET-MG, em Varginha. Desenvolvo aplicações web e mobile, trabalho com visão computacional e escrevo uma engine voxel em C.
+Estudante de Sistemas de Informação no UFCI-MG, em Varginha. Desenvolvo aplicações web e mobile, trabalho com visão computacional e escrevo uma engine voxel em C.
 
 ## Projetos
 
