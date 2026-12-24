@@ -4,8 +4,8 @@ Estudante de Sistemas de Informação na UFCI-MG, em Varginha. Desenvolvo aplica
 
 ## Projetos
 
-### [MineGame](https://github.com/Julio-Net0/MineGame)
-Engine voxel inspirada em Minecraft, escrita do zero em C17 com OpenGL. Tem terreno procedural infinito, biomas, geração de chunks em várias threads e mundo persistente. Há [versões para Linux e Windows](https://github.com/Julio-Net0/MineGame/releases/latest).
+### [Itaoca](https://github.com/Julio-Net0/Itaoca)
+Engine voxel inspirada em Minecraft, escrita do zero em C17 com OpenGL. Tem terreno procedural infinito, biomas, geração de chunks em várias threads e mundo persistente. Há [versões para Linux e Windows](https://github.com/Julio-Net0/Itaoca/releases/latest).
 
 `C17` `OpenGL` `GLSL` `CMake`
 
